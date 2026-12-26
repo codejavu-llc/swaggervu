@@ -21,7 +21,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   for one logical request share its budget unit. The option does not cap each
   HTTP exchange separately. Counting behavior and defaults are unchanged.
 
-- Use Go 1.26.11 for CI and releases, including the standard-library security
+- Use Go 1.26.12 for CI and releases, including the standard-library security
   fixes needed by the vulnerability gate.
 
 - Update kin-openapi to the patched 0.149.0 release while preserving OpenAPI 3.0
